@@ -4,7 +4,7 @@ An Excel-based retail sales and profitability analysis project exploring busines
 
 ## Project Overview
 
-This project analyzes retail sales data using Microsoft Excel 2016 to evaluate sales performance, profitability, product categories, customer segments, geographic performance, and monthly trends.
+This project analyzes retail sales data using Microsoft Excel  to evaluate sales performance, profitability, product categories, customer segments, geographic performance, and monthly trends.
 
 The objective was to transform raw retail data into meaningful business insights through data preparation, PivotTables, analytical calculations, charts, and an interactive-style dashboard.
 
